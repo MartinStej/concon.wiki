@@ -1,0 +1,6 @@
+# Issues/notes
+ * [ ] concon.spec - probably invalid path (UCA_lib/...) -> fix
+
+# Features
+ * [ ] Auto build binaries for Linux (x64) and Windows (x64?)
+ * [ ] Auto push binaries to another repo
