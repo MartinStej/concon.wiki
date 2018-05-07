@@ -4,6 +4,7 @@
  * [ ] CONTRIBUTING.rst - `$ mkvirtualenv concon` - missing sourcing script
        `$ source /usr/share/virtualenvwrapper/virtualenvwrapper.sh`
  * [ ] Remove Eclipse/PyCharm files? Namely: `.settings`, `.editorconfig`, `.project`
+ * [ ] Josef as contributor
 
 # Features
  * [ ] Auto build binaries for Linux (x64) and Windows (x64?)
