@@ -1,7 +1,8 @@
 # Issues/notes
  * [ ] concon.spec - probably invalid path (UCA_lib/...) -> fix
  * [ ] setup.py - need update requirements
- * [ ] CONTRIBUTING.rst - `mkvirtualenv concon` - not part of wrapper anymore? Changed API?
+ * [ ] CONTRIBUTING.rst - `$ mkvirtualenv concon` - missing sourcing script
+       `$ source /usr/share/virtualenvwrapper/virtualenvwrapper.sh`
 
 
 # Features
