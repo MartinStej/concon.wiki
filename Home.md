@@ -3,7 +3,7 @@
  * [ ] setup.py - need update requirements
  * [ ] CONTRIBUTING.rst - `$ mkvirtualenv concon` - missing sourcing script
        `$ source /usr/share/virtualenvwrapper/virtualenvwrapper.sh`
-
+ * [ ] Remove Eclipse/PyCharm files? Namely: `.settings`, `.editorconfig`, `.project`
 
 # Features
  * [ ] Auto build binaries for Linux (x64) and Windows (x64?)
