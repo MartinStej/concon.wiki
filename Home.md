@@ -1,5 +1,6 @@
 # Issues/notes
  * [ ] concon.spec - probably invalid path (UCA_lib/...) -> fix
+ * [ ] setup.py - need update requirements
 
 # Features
  * [ ] Auto build binaries for Linux (x64) and Windows (x64?)
